@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/freelancer/public"
+        "preview_url": "https://templates.microweber.com/freelancer/public",
+        "target-dir": "Freelancer"
     },
-    "target-dir": "Freelancer"
+    "license": "MIT"
 }
