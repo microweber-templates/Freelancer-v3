@@ -9,52 +9,64 @@
     .fl-page h1, .fl-page h2, .fl-page h3, .fl-page p, .fl-page a { color: #1a1a1a; }
     .fl-page a { text-decoration: none; }
     .fl-wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-    .fl-header { background: rgb(0, 0, 0); display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 18px 28px; min-height: 106px; flex-wrap: nowrap; }
+    .fl-header { position: relative; background: rgb(0, 0, 0); display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 0 88px 0 63px; height: 106px; min-height: 106px; box-sizing: border-box; flex-wrap: nowrap; }
     .fl-nav { display: flex; gap: 8px 26px; flex-wrap: nowrap; }
     .fl-page .fl-header a { color: rgb(255, 255, 255); }
     .fl-page .fl-header .fl-nav a.is-home span { position: relative; }
     .fl-page .fl-header .fl-nav a.is-home span::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1px; background: rgb(255, 255, 255); }
-    .fl-page a.fl-mark { color: #fff; font-weight: 700; font-size: 30px; letter-spacing: -0.03em; }
-    .fl-page a.fl-phone { color: #ffce53; border: 1px solid #ffce53; border-radius: 999px; padding: 8px 16px; font-weight: 600; }
-    .fl-hero { position: relative; background: #000; min-height: 720px; overflow: hidden; }
+    .fl-page a.fl-mark, .fl-page a.fl-mark b { color: #fff; font-weight: 600; font-size: 30px; line-height: 43px; letter-spacing: 0; }
+    .fl-page a.fl-phone { color: rgb(255, 255, 255); border: 2px solid rgb(255, 255, 255); border-radius: 100px; padding: 10px 32px; font-weight: 400; font-size: 16px; }
+    .fl-toggle { display: none; width: 25px; height: 25px; padding: 0; border: 0; background: transparent; flex-direction: column; justify-content: center; gap: 4px; }
+    .fl-toggle span { display: block; height: 2px; background: rgb(255, 255, 255); }
+    .fl-hero { position: relative; background: #000; min-height: 820px; overflow: hidden; }
     .fl-wave { position: absolute; top: 0; left: 0; width: 100%; height: 52%; z-index: 1; display: block; }
     .fl-wave path { fill: #ffcf57; }
-    .fl-hero-inner { position: relative; z-index: 2; max-width: 1120px; margin: 0 auto; min-height: 720px; padding: 48px 24px 36px; }
+    .fl-hero-inner { position: relative; z-index: 2; max-width: 1120px; margin: 0 auto; min-height: 820px; padding: 401px 24px 36px; }
     .fl-hero-copy { max-width: 640px; position: relative; z-index: 3; }
     .fl-hello { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
     .fl-hello img { width: 74px; height: 74px; border-radius: 50%; object-fit: cover; background: #fff; }
-    .fl-page .fl-hero h1 { color: rgb(0, 0, 0); background: #fff; border-radius: 999px; display: inline-block; margin: 0; padding: 10px 22px; font-size: 44px; line-height: 1.1; font-weight: 500; box-shadow: 0 1rem 3rem rgba(0,0,0,.18); }
+    .fl-page .fl-hero h1 { color: rgb(0, 0, 0); background: #fff; border-radius: 999px; display: inline-block; margin: 0; padding: 10px 22px; font-size: 44px; line-height: 1.1; font-weight: 400; box-shadow: 0 1rem 3rem rgba(0,0,0,.18); }
     .fl-page .fl-hero h1 b { color: rgb(0, 0, 0); font-weight: 700; }
     .fl-page .fl-hero h2 { color: rgb(255, 206, 83); background: #fff; border-radius: 100px; display: block; width: fit-content; max-width: 100%; margin: 0 0 22px; padding: 12px 22px; font-size: 38px; font-weight: 400; line-height: 1.25; box-shadow: 0 1rem 3rem rgba(0,0,0,.18); }
     .fl-page a.fl-talk { color: rgb(255, 255, 255); background: rgb(0, 0, 0); border: 2px solid rgb(255, 255, 255); border-radius: 100px; display: inline-block; padding: 12px 26px; font-weight: 400; }
-    .fl-portrait { position: absolute; z-index: 3; right: 48px; bottom: 28px; width: 300px; height: 300px; border-radius: 50%; background: #fff; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; }
-    .fl-portrait img { width: 124%; max-width: none; height: auto; display: block; }
+    .fl-portrait { position: absolute; z-index: 3; left: 739px; top: 330px; width: 550px; height: 367px; border-radius: 0; background: transparent; overflow: visible; }
+    .fl-portrait img { width: 550px; height: 367px; max-width: none; object-fit: contain; display: block; }
     .fl-story, .fl-facts, .fl-services, .fl-projects, .fl-contact { padding: 72px 0; }
     .fl-clients { background: #f9f9f9; padding: 56px 0; }
     .fl-split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
     .fl-photo { width: 100%; height: 420px; object-fit: cover; border-radius: 20px; display: block; }
     .fl-pill { background: #ffcf57; border-radius: 12px; display: flex; align-items: center; justify-content: flex-end; gap: 16px; padding: 10px 14px 10px 24px; margin-bottom: 18px; }
     .fl-pill img { width: 86px; height: 86px; border-radius: 50%; object-fit: cover; }
-    .fl-page .fl-pill h2 { color: #fff; margin: 0; font-size: 32px; }
+    .fl-page .fl-pill h2 { color: #fff; margin: 0; font-size: 52px; font-weight: 400; }
+    .fl-services .fl-pill, .fl-projects .fl-pill { min-height: 180px; border-radius: 10px; justify-content: center; }
+    .fl-services .fl-pill { width: min(925px, 100%); margin-left: auto; margin-right: auto; }
+    .fl-services .fl-pill img, .fl-projects .fl-pill img { width: 160px; height: 160px; border-radius: 100px; }
+    .fl-projects .fl-pill { width: min(735px, 100%); margin-left: auto; margin-right: -21px; }
+    .fl-svc { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .fl-ico { width: 90px; height: 90px; flex: 0 0 90px; }
     .fl-story .fl-pill { border-radius: 10px; min-height: 160px; }
     .fl-story .fl-pill img { width: 160px; height: 160px; border-radius: 100px; }
     .fl-page .fl-story .fl-pill h2 { color: rgb(255, 255, 255); font-size: 52px; font-weight: 400; }
-    .fl-say { background: rgb(255, 207, 87); border-radius: 10px; display: flex; align-items: center; justify-content: center; gap: 24px; min-height: 180px; margin-bottom: 28px; padding: 16px 24px; }
+    .fl-say { background: rgb(255, 207, 87); border-radius: 10px; display: flex; align-items: center; justify-content: center; gap: 24px; width: 545px; min-height: 180px; margin: 0 0 28px -21px; padding: 16px 24px; box-sizing: border-box; }
     .fl-say img { width: 160px; height: 160px; border-radius: 100px; object-fit: cover; }
     .fl-page .fl-say h2 { color: rgb(255, 255, 255); margin: 0; font-size: 52px; font-weight: 400; }
-    .fl-contact-grid { display: grid; grid-template-columns: 0.8fr 1.1fr 1.1fr; gap: 28px; align-items: start; }
-    .fl-service-pills { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
-    .fl-page .fl-service-pills a { color: rgb(0, 0, 0); background: rgb(255, 207, 87); border-radius: 100px; padding: 8px 16px; font-weight: 600; }
+    .fl-contact-grid { display: grid; grid-template-columns: 280px 1fr; gap: 28px; align-items: start; }
+    .fl-contact-card { border: 1px solid rgb(236, 236, 236); border-radius: 20px; padding: 28px 24px; }
+    .fl-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .fl-page .fl-chips a { color: rgb(0, 0, 0); background: transparent; border: 1px solid rgb(236, 236, 236); border-radius: 20px; padding: 7px 14px; font-size: 14px; font-weight: 400; }
+    .fl-page a.fl-mail { color: rgb(255, 196, 48); font-size: 16px; font-weight: 400; }
     .fl-checks { display: flex; flex-wrap: wrap; gap: 8px 14px; }
     .fl-checks label { display: inline-flex; align-items: center; gap: 6px; color: rgb(0, 0, 0); }
-    .fl-page .fl-story h3, .fl-page .fl-services h3, .fl-page .fl-contact h3 { margin: 0 0 12px; font-size: 28px; }
+    .fl-page .fl-story h3 { margin: 0 0 12px; font-size: 44px; font-weight: 700; }
+    .fl-page .fl-services h3 { margin: 0 0 12px; color: rgb(0, 0, 0); font-size: 44px; font-weight: 400; }
+    .fl-page .fl-contact h3 { margin: 0 0 12px; font-size: 28px; }
     .fl-page .fl-story p, .fl-page .fl-services p, .fl-page .fl-contact p { line-height: 1.6; margin: 0 0 12px; }
     .fl-page .fl-story a { color: #111; text-decoration: underline; }
     .fl-card { border: 1px solid #ececec; border-radius: 20px; overflow: hidden; }
     .fl-card h3 { margin: 0; padding: 16px 24px; border-bottom: 1px solid #ececec; }
     .fl-row { display: flex; border-bottom: 1px solid #ececec; }
     .fl-row span { min-width: 140px; padding: 14px 22px; color: #ffce53; font-weight: 700; border-right: 1px solid #ececec; }
-    .fl-row b { padding: 14px 18px; font-weight: 500; }
+    .fl-row b { padding: 14px 18px; font-size: 16px; font-weight: 400; }
     .fl-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
     .fl-stat { border-bottom: 1px solid #ececec; padding-bottom: 12px; }
     .fl-page .fl-stat b { color: rgb(0, 0, 0); font-size: 64px; font-weight: 400; display: block; line-height: 1; }
@@ -74,23 +86,40 @@
     .fl-page .fl-work h3 { margin: 0; font-size: 22px; }
     .fl-contact { background: #fff; }
     .fl-page p.fl-lead { color: #ffce53; font-weight: 700; font-size: 20px; }
-    .fl-form { display: grid; gap: 10px; margin-top: 12px; }
-    .fl-form input, .fl-form textarea { font: inherit; border: 1px solid #ececec; border-radius: 12px; padding: 12px 14px; }
-    .fl-page button.fl-send { color: #111; background: #ffce53; border: 0; border-radius: 999px; padding: 12px 22px; font-weight: 700; width: fit-content; cursor: pointer; }
-    .fl-footer { background: #111; padding: 28px 16px; text-align: center; }
-    .fl-page .fl-footer p { color: #fff; margin: 0; }
+    .fl-form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; margin-top: 0; }
+    .fl-form .fl-checks, .fl-form textarea, .fl-form .fl-send { grid-column: 1 / -1; }
+    .fl-form input[type="text"], .fl-form input[type="email"], .fl-form textarea { font: inherit; border: 1px solid #ececec; border-radius: 5px; padding: 14px 14px; background: #fff; min-height: 52px; }
+    .fl-form input[type="checkbox"] { width: auto; min-height: 0; margin: 0; }
+    .fl-form textarea { min-height: 100px; }
+    .fl-page button.fl-send { color: rgb(255, 255, 255); background: rgb(0, 0, 0); border: 2px solid rgb(0, 0, 0); border-radius: 100px; padding: 12px 28px; font-weight: 400; width: fit-content; justify-self: end; cursor: pointer; }
+    .fl-footer { background: #111; padding: 28px 16px 28px 75px; text-align: left; }
+    .fl-page .fl-footer p { color: #fff; margin: 0; font-size: 14px; font-weight: 400; }
     @media (max-width: 800px) {
+        .fl-page { overflow-x: clip; }
         .fl-hero, .fl-hero-inner { min-height: 0; }
         .fl-wave { height: 42%; }
-        .fl-split, .fl-grid, .fl-cards, .fl-stats, .fl-contact-grid { grid-template-columns: 1fr; }
+        .fl-split, .fl-grid, .fl-cards, .fl-contact-grid, .fl-form { grid-template-columns: 1fr; }
+        .fl-grid, .fl-cards, .fl-svc, .fl-svc > div, .fl-work { min-width: 0; }
+        .fl-svc { box-sizing: border-box; max-width: 100%; }
+        .fl-page .fl-services h3 { font-size: 28px; }
+        .fl-ico { width: 64px; height: 64px; flex-basis: 64px; }
+        .fl-stats { grid-template-columns: 1fr 1fr; }
+        .fl-page .fl-stat b { font-size: 27.85px; }
+        .fl-page .fl-story .fl-pill h2 { font-size: 24.71px; }
         .fl-nav { display: none; }
-        .fl-header { flex-wrap: wrap; justify-content: center; min-height: 0; }
-        .fl-phone { margin: 0 auto; }
-        .fl-portrait { position: relative; right: auto; bottom: auto; width: min(100%, 340px); height: auto; margin: 36px 0 0; border-radius: 0; background: transparent; }
-        .fl-portrait img { width: 100%; height: auto; border-radius: 0; }
+        .fl-header { display: block; height: auto; min-height: 141px; padding: 25px 0 18px; }
+        .fl-mark { display: inline-block; }
+        .fl-phone { display: inline-block; margin: 5px 0 0 112px; }
+        .fl-toggle { display: inline-flex; position: absolute; left: 326px; top: 85px; }
+        .fl-hero-inner { padding-top: 80px; min-height: 0; }
+        .fl-portrait { position: relative; left: 12px; top: auto; width: 550px; height: 367px; margin: 36px 0 0; }
+        .fl-portrait img { width: 550px; height: 367px; }
         .fl-page .fl-hero h1 { font-size: 32px; }
         .fl-page .fl-hero h2 { font-size: 22px; }
         .fl-photo { height: 260px; }
+        .fl-say { width: min(545px, 100%); margin-left: 0; }
+        .fl-projects .fl-pill { margin-right: 0; width: 100%; }
+        .fl-page button.fl-send { justify-self: start; }
     }
 </style>
 @endsection
@@ -98,7 +127,8 @@
 @section('content')
 <div class="fl-page">
     <header class="fl-header" id="top">
-        <a class="fl-mark" href="{{ site_url() }}">#FreeLancer</a>
+        <a class="fl-mark" href="{{ site_url() }}"><b>#FreeLancer</b></a>
+        <button class="fl-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
         <nav class="fl-nav" aria-label="Primary">
             <a class="is-home" href="{{ site_url() }}"><span>Home</span></a>
             <a href="#blog">Blog</a>
@@ -120,9 +150,9 @@
                 <h2>I’m available for freelance work.</h2>
                 <a class="fl-talk" href="#contact">Let's Talk</a>
             </div>
-            <div class="fl-portrait">
-                <img src="{{ template_asset('img/layouts/freelancer/portrait-happy-excited-man-holding-laptop-computer.png') }}" alt="Joshua with a laptop">
-            </div>
+        </div>
+        <div class="fl-portrait">
+            <img src="{{ template_asset('img/layouts/freelancer/portrait-happy-excited-man-holding-laptop-computer.png') }}" alt="Joshua with a laptop">
         </div>
     </section>
 
@@ -174,25 +204,37 @@
     <section class="fl-services" id="services">
         <div class="fl-wrap">
             <div class="fl-pill">
-                <h2>Services</h2>
                 <img src="{{ template_asset('img/layouts/freelancer/handshake-man-woman-after-signing-business-contract-closeup.jpg') }}" alt="Handshake after a signed contract">
+                <h2>Services</h2>
             </div>
             <div class="fl-grid">
                 <article class="fl-svc">
-                    <h3>Websites</h3>
-                    <p>You may want to explore Too CSS for great collection of free HTML CSS templates.</p>
+                    <div>
+                        <h3>Websites</h3>
+                        <p>You may want to explore Too CSS for great collection of free HTML CSS templates.</p>
+                    </div>
+                    <svg class="fl-ico" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg>
                 </article>
                 <article class="fl-svc">
-                    <h3>Branding</h3>
-                    <p>You can explore more CSS templates on TemplateMo website by browsing through different tags.</p>
+                    <div>
+                        <h3>Branding</h3>
+                        <p>You can explore more CSS templates on TemplateMo website by browsing through different tags.</p>
+                    </div>
+                    <svg class="fl-ico" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.2" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3 11c.4.4.7.9.8 1.5h4.4c.1-.6.4-1.1.8-1.5A6 6 0 0 0 12 3z"/></svg>
                 </article>
                 <article class="fl-svc">
-                    <h3>Ecommerce</h3>
-                    <p>If you need a customized ecommerce website for your business, feel free to discuss with me.</p>
+                    <div>
+                        <h3>Ecommerce</h3>
+                        <p>If you need a customized ecommerce website for your business, feel free to discuss with me.</p>
+                    </div>
+                    <svg class="fl-ico" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.2" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>
                 </article>
                 <article class="fl-svc">
-                    <h3>SEO</h3>
-                    <p>To list your website first on any search engine, we will work together. First Portfolio is one-page CSS Template for free download.</p>
+                    <div>
+                        <h3>SEO</h3>
+                        <p>To list your website first on any search engine, we will work together. First Portfolio is one-page CSS Template for free download.</p>
+                    </div>
+                    <svg class="fl-ico" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9 10.5h4.2a1.8 1.8 0 0 1 0 3.6H9"/></svg>
                 </article>
             </div>
         </div>
@@ -200,7 +242,10 @@
 
     <section class="fl-projects" id="blog">
         <div class="fl-wrap">
-            <h2>Projects</h2>
+            <div class="fl-pill">
+                <img src="{{ template_asset('img/layouts/freelancer/happy-bearded-young-man.jpg') }}" alt="">
+                <h2>Projects</h2>
+            </div>
             <div class="fl-cards">
                 <article class="fl-work">
                     <img src="{{ template_asset('img/layouts/freelancer/projects/nikhil-KO4io-eCAXA-unsplash.jpg') }}" alt="Branding project">
@@ -225,24 +270,16 @@
                 <h2>Say Hi</h2>
             </div>
             <div class="fl-contact-grid">
-                <div>
-                    <h3>Services</h3>
-                    <div class="fl-service-pills">
+                <aside class="fl-contact-card">
+                    <div class="fl-chips">
                         <a href="#services">Websites</a>
                         <a href="#services">Branding</a>
                         <a href="#services">Ecommerce</a>
                         <a href="#services">SEO</a>
                     </div>
-                </div>
-                <div>
-                    <h3>Stay connected</h3>
-                    <p>Start a project</p>
-                    <p class="fl-lead">I’m available for freelance projects</p>
-                    <h3>About</h3>
-                    <p>Joshua is a professional web developer. Feel free to get in touch with me.</p>
-                    <p>Email hello@josh.design</p>
-                    <p>Call 120-240-9600</p>
-                </div>
+                    <p><a class="fl-mail" href="mailto:hello@josh.design">hello@josh.design</a></p>
+                    <p><a class="fl-mail" href="tel:120-240-9600">120-240-9600</a></p>
+                </aside>
                 <form class="fl-form" action="#contact">
                     <input type="text" name="name" placeholder="Name" aria-label="Name">
                     <input type="email" name="email" placeholder="Email address" aria-label="Email address">
