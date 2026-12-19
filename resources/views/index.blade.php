@@ -59,9 +59,9 @@
     .fl-contact-card strong { display: block; margin: 0 0 12px; font-size: 16px; font-weight: 700; }
     .fl-contact-card strong.fl-next { margin-top: 24px; }
     .fl-socials { display: flex; gap: 25px; margin-bottom: 8px; }
-    .fl-page .fl-socials a { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; color: rgb(255, 196, 48); border-radius: 100px; }
+    .fl-page .fl-socials a { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; color: rgb(0, 0, 0); border-radius: 100px; }
     .fl-socials i { font-family: "Material Design Icons"; font-size: 20px; line-height: 1; font-style: normal; }
-    .fl-socials i:before { font-family: "Material Design Icons"; }
+    .fl-socials i:before { font-family: "Material Design Icons"; color: rgb(0, 0, 0); }
     .fl-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
     .fl-page .fl-chips a { color: rgb(0, 0, 0); background: transparent; border: 1px solid rgb(236, 236, 236); border-radius: 20px; padding: 7px 14px; font-size: 14px; font-weight: 400; }
     .fl-page a.fl-mail { color: rgb(255, 196, 48); font-size: 16px; font-weight: 400; }
