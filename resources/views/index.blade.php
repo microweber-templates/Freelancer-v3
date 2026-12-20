@@ -104,6 +104,12 @@
     .fl-page button.fl-send { color: rgb(255, 255, 255); background: rgb(0, 0, 0); border: 2px solid rgb(0, 0, 0); border-radius: 100px; padding: 12px 28px; font-weight: 400; width: fit-content; justify-self: end; cursor: pointer; }
     .fl-footer { background: #111; padding: 28px 16px 28px 75px; text-align: left; }
     .fl-page .fl-footer p { color: #fff; margin: 0; font-size: 14px; font-weight: 400; }
+    @media (max-width: 1200px) {
+        .fl-contact-grid { grid-template-columns: 1fr 1fr; }
+        .fl-form { grid-column: 1 / -1; min-width: 0; }
+        .fl-contact-card { min-width: 0; }
+        .fl-checks { max-width: 100%; }
+    }
     @media (max-width: 800px) {
         .fl-page { overflow-x: clip; }
         .fl-hero { min-height: 1018px; }
@@ -118,7 +124,7 @@
         .fl-page .fl-stat b { font-size: 27.85px; }
         .fl-page .fl-story .fl-pill h2 { font-size: 24.71px; }
         .fl-nav { display: none; }
-        .fl-header { display: block; height: auto; min-height: 141px; padding: 25px 0 18px; }
+        .fl-header { display: block; height: auto; min-height: 141px; padding: 25px 16px 18px; }
         .fl-mark { display: inline-block; }
         .fl-phone { display: inline-block; margin: 5px 0 0 112px; }
         .fl-toggle { display: inline-flex; position: absolute; left: 326px; top: 85px; }
@@ -132,6 +138,9 @@
         .fl-page .fl-hero h2 { font-size: 22px; }
         .fl-photo { height: 260px; }
         .fl-say { width: min(545px, 100%); margin-left: 0; }
+        .fl-services .fl-pill, .fl-projects .fl-pill { width: 100%; max-width: 100%; margin-right: 0; box-sizing: border-box; flex-wrap: wrap; }
+        .fl-services .fl-pill img, .fl-projects .fl-pill img { width: 96px; height: 96px; }
+        .fl-page .fl-services .fl-pill h2, .fl-page .fl-projects .fl-pill h2 { font-size: 32px; }
         .fl-projects .fl-pill { margin-right: 0; width: 100%; }
         .fl-page button.fl-send { justify-self: start; }
     }
