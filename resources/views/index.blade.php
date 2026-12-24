@@ -148,6 +148,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="fl-page">
     <header class="fl-header" id="top">
         <a class="fl-mark" href="{{ site_url() }}"><b>#FreeLancer</b></a>
@@ -338,6 +339,7 @@
     <footer class="fl-footer">
         <p>&copy; All Rights Reserved.</p>
     </footer>
+</div>
 </div>
 @endsection
 
